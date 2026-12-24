@@ -1,0 +1,280 @@
+{
+  "datasets": [
+    {
+      "id": "pokeflex",
+      "title": "PokeFlex",
+      "samples": [
+        {
+          "id": "MemoryFoam_T5_pointworld_front_new",
+          "name": "MemoryFoam · T5",
+          "video": "media/videos/pokeflex/MemoryFoam_T5_pointworld_front_new.mp4",
+          "poster": "media/posters/pokeflex/MemoryFoam_T5_pointworld_front_new.jpg",
+          "width": 1728,
+          "height": 624,
+          "duration": 2.43,
+          "posterTime": 1.215,
+          "posterWidth": 1440,
+          "posterHeight": 520
+        },
+        {
+          "id": "PlushDice_T3_pointworld_front_new",
+          "name": "PlushDice · T3",
+          "video": "media/videos/pokeflex/PlushDice_T3_pointworld_front_new.mp4",
+          "poster": "media/posters/pokeflex/PlushDice_T3_pointworld_front_new.jpg",
+          "width": 1728,
+          "height": 624,
+          "duration": 2.43,
+          "posterTime": 1.215,
+          "posterWidth": 1440,
+          "posterHeight": 520
+        },
+        {
+          "id": "PlushOctopus_T4_pointworld_front_new",
+          "name": "PlushOctopus · T4",
+          "video": "media/videos/pokeflex/PlushOctopus_T4_pointworld_front_new.mp4",
+          "poster": "media/posters/pokeflex/PlushOctopus_T4_pointworld_front_new.jpg",
+          "width": 1728,
+          "height": 624,
+          "duration": 2.43,
+          "posterTime": 1.215,
+          "posterWidth": 1440,
+          "posterHeight": 520
+        },
+        {
+          "id": "3dPrintedPyramid_T6_pointworld_front_new",
+          "name": "3dPrintedPyramid · T6",
+          "video": "media/videos/pokeflex/3dPrintedPyramid_T6_pointworld_front_new.mp4",
+          "poster": "media/posters/pokeflex/3dPrintedPyramid_T6_pointworld_front_new.jpg",
+          "width": 1728,
+          "height": 624,
+          "duration": 2.43,
+          "posterTime": 1.215,
+          "posterWidth": 1440,
+          "posterHeight": 520
+        },
+        {
+          "id": "ToiletPaperRoll_T1_pointworld_front_new",
+          "name": "ToiletPaperRoll · T1",
+          "video": "media/videos/pokeflex/ToiletPaperRoll_T1_pointworld_front_new.mp4",
+          "poster": "media/posters/pokeflex/ToiletPaperRoll_T1_pointworld_front_new.jpg",
+          "width": 1728,
+          "height": 624,
+          "duration": 2.43,
+          "posterTime": 1.215,
+          "posterWidth": 1440,
+          "posterHeight": 520
+        }
+      ]
+    },
+    {
+      "id": "dt4d",
+      "title": "DT4D",
+      "samples": [
+        {
+          "id": "bearVGG_Turn1_gt_ours_dnf_grid",
+          "name": "bearVGG · Turn1",
+          "video": "media/videos/dt4d/bearVGG_Turn1_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/bearVGG_Turn1_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "bucksYJL_Death2_gt_ours_dnf_grid",
+          "name": "bucksYJL · Death2",
+          "video": "media/videos/dt4d/bucksYJL_Death2_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/bucksYJL_Death2_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "deerFEL_SwimRotRightRM_gt_ours_dnf_grid",
+          "name": "deerFEL · SwimRotRightRM",
+          "video": "media/videos/dt4d/deerFEL_SwimRotRightRM_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/deerFEL_SwimRotRightRM_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "foxWDFS_Fall3_gt_ours_dnf_grid",
+          "name": "foxWDFS · Fall3",
+          "video": "media/videos/dt4d/foxWDFS_Fall3_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/foxWDFS_Fall3_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "foxWDFS_Run0_gt_ours_dnf_grid",
+          "name": "foxWDFS · Run0",
+          "video": "media/videos/dt4d/foxWDFS_Run0_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/foxWDFS_Run0_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "foxWDFS_WalkBack0_gt_ours_dnf_grid",
+          "name": "foxWDFS · WalkBack0",
+          "video": "media/videos/dt4d/foxWDFS_WalkBack0_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/foxWDFS_WalkBack0_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "grizzRSS_Trot2_gt_ours_dnf_grid",
+          "name": "grizzRSS · Trot2",
+          "video": "media/videos/dt4d/grizzRSS_Trot2_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/grizzRSS_Trot2_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "pumaRW_SneakIdles2_gt_ours_dnf_grid",
+          "name": "pumaRW · SneakIdles2",
+          "video": "media/videos/dt4d/pumaRW_SneakIdles2_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/pumaRW_SneakIdles2_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        },
+        {
+          "id": "pumaRW_Swim9_gt_ours_dnf_grid",
+          "name": "pumaRW · Swim9",
+          "video": "media/videos/dt4d/pumaRW_Swim9_gt_ours_dnf_grid.mp4",
+          "poster": "media/posters/dt4d/pumaRW_Swim9_gt_ours_dnf_grid.jpg",
+          "width": 1728,
+          "height": 1200,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1440,
+          "posterHeight": 1000
+        }
+      ]
+    },
+    {
+      "id": "pgnd",
+      "title": "PGND",
+      "samples": [
+        {
+          "id": "bread_episode_0020_gt_ours_pgnd_lit_k1p8_a04",
+          "name": "bread",
+          "video": "media/videos/pgnd/bread_episode_0020_gt_ours_pgnd_lit_k1p8_a04.mp4?v=7d84a33bc889",
+          "poster": "media/posters/pgnd/bread_episode_0020_gt_ours_pgnd_lit_k1p8_a04.jpg?v=7d84a33bc889",
+          "width": 2040,
+          "height": 528,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1920,
+          "posterHeight": 496
+        },
+        {
+          "id": "sloth_episode_0002_gt_ours_pgnd_lit_k1p8_a04_compact",
+          "name": "sloth",
+          "video": "media/videos/pgnd/sloth_episode_0002_gt_ours_pgnd_lit_k1p8_a04_compact.mp4?v=637dfc11e7ee",
+          "poster": "media/posters/pgnd/sloth_episode_0002_gt_ours_pgnd_lit_k1p8_a04_compact.jpg?v=637dfc11e7ee",
+          "width": 1908,
+          "height": 528,
+          "duration": 4.0,
+          "posterTime": 2.0,
+          "posterWidth": 1908,
+          "posterHeight": 528
+        }
+      ]
+    },
+    {
+      "id": "amass",
+      "title": "AMASS",
+      "samples": [
+        {
+          "id": "bmlrub_gt_ours_physmop",
+          "name": "BMLrub",
+          "video": "media/videos/amass/bmlrub_gt_ours_physmop.mp4",
+          "poster": "media/posters/amass/bmlrub_gt_ours_physmop.jpg",
+          "width": 1920,
+          "height": 768,
+          "duration": 10.0,
+          "posterTime": 5.0,
+          "posterWidth": 1440,
+          "posterHeight": 576
+        },
+        {
+          "id": "rub004_0003_treadmill_jog_gt_ours_physmop",
+          "name": "rub004 · treadmill jog",
+          "video": "media/videos/amass/rub004_0003_treadmill_jog_gt_ours_physmop.mp4",
+          "poster": "media/posters/amass/rub004_0003_treadmill_jog_gt_ours_physmop.jpg",
+          "width": 1920,
+          "height": 768,
+          "duration": 10.0,
+          "posterTime": 5.0,
+          "posterWidth": 1440,
+          "posterHeight": 576
+        },
+        {
+          "id": "rub041_0010_normal_jog2_gt_ours_physmop",
+          "name": "rub041 · normal jog2",
+          "video": "media/videos/amass/rub041_0010_normal_jog2_gt_ours_physmop.mp4",
+          "poster": "media/posters/amass/rub041_0010_normal_jog2_gt_ours_physmop.jpg",
+          "width": 1920,
+          "height": 768,
+          "duration": 2.1,
+          "posterTime": 1.05,
+          "posterWidth": 1440,
+          "posterHeight": 576
+        },
+        {
+          "id": "rub094_0013_knocking1_gt_ours_physmop",
+          "name": "rub094 · knocking1",
+          "video": "media/videos/amass/rub094_0013_knocking1_gt_ours_physmop.mp4",
+          "poster": "media/posters/amass/rub094_0013_knocking1_gt_ours_physmop.jpg",
+          "width": 1920,
+          "height": 768,
+          "duration": 4.97,
+          "posterTime": 2.485,
+          "posterWidth": 1440,
+          "posterHeight": 576
+        },
+        {
+          "id": "rub102_0014_knocking2_gt_ours_physmop",
+          "name": "rub102 · knocking2",
+          "video": "media/videos/amass/rub102_0014_knocking2_gt_ours_physmop.mp4",
+          "poster": "media/posters/amass/rub102_0014_knocking2_gt_ours_physmop.jpg",
+          "width": 1920,
+          "height": 768,
+          "duration": 8.03,
+          "posterTime": 4.015,
+          "posterWidth": 1440,
+          "posterHeight": 576
+        }
+      ]
+    }
+  ]
+}
